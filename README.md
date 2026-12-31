@@ -1,5 +1,8 @@
 # manifoldcad-skill
 
+**This is a demo. I'm not taking it any further, so the repo is archived. Feel
+free to fork it.**
+
 A Claude Code skill for writing 3D models as ManifoldCAD scripts and handing back
 a manifoldcad.org link that opens and runs them.
 
