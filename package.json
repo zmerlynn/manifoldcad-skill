@@ -1,0 +1,11 @@
+{
+  "name": "manifoldcad-skill",
+  "version": "0.2.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "description": "Validate ManifoldCAD scripts locally and emit manifoldcad.org links.",
+  "dependencies": {
+    "manifold-cad": "4.0.0"
+  }
+}

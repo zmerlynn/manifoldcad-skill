@@ -1,0 +1,4 @@
+node_modules/
+examples/upstream/
+*.glb
+*.3mf
